@@ -1,0 +1,6 @@
+{
+  "name": "Sucrose1 R&D Workbench",
+  "description": "Private R&D workbench, deterministic 3-layer compiler, capability sandbox, and technical specification for the Sucrose1 programming language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
